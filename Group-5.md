@@ -7,6 +7,4 @@
 |--------|-----------------|----------------|
 | 1. | Sakshi N. Juvekar | 8296092238 |
 
-|![](c:/downloads/nature1.jpg)|
-
-![](c:/desktop/nature1.jpg)s
+![nature1](https://user-images.githubusercontent.com/105409882/168474785-54cd17e4-237e-4c91-8a99-432efe1765a3.jpg)
