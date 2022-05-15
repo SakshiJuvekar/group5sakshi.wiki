@@ -3,8 +3,9 @@
 ### Need Statement 
 
 
-| S1. NO | Name of Student | Contact Number |
-|--------|-----------------|----------------|
+| S1. NO | Name of Student | Contact Number |Image|
+|--------|-----------------|----------------|-----|
 | 1. | Sakshi N. Juvekar | 8296092238 |
+![nature1](https://user-images.githubusercontent.com/105409882/168474821-b210b1ab-577f-4c84-99d2-f43ee71e16aa.jpg)
 
-![nature1](https://user-images.githubusercontent.com/105409882/168474785-54cd17e4-237e-4c91-8a99-432efe1765a3.jpg)
+
