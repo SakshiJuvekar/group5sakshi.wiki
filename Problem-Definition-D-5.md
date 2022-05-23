@@ -24,4 +24,5 @@ XYZ bank need an automatic coin storing machine which also be used in cash count
 | 16. | Do you need the machine to detect the defected coins? | Yes | Function |
 | 17. | What should be the warranty of the machine? | At least for 2 years | Constrain | 
 | 18. | What should be the color of the machine? | It should be white | Objective |
-| 19. | What should be the shape of the machine? | It should be rectangle | Objective
+| 19. | What should be the shape of the machine? | It should be rectangle | Objective |
+| 20. | In 1 min how many coins it should detect? | 
