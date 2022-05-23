@@ -9,7 +9,7 @@ XYZ bank need an automatic coin storing machine which also be used in cash count
 | 1. | Should be machine be automatic /manual | It should be automatic | Objective |
 | 2. | Machine should be portable /fixed | It should be portable | Objective |
 | 3. | What should be the size of the machine ? | 2 Cubic feet | constrain |
-| 4. | How much should be cost? | its should be upto 3500 |
+| 4. | How much should be cost? | its should be upto 3500 | constrain |
 | 5. | Within how many days it should get ready ? | Within 3 months | constrain |
 | 6. | The machine should run on battery or electricity | On electricity | Function |
 | 7. | What should be the maximum weight of the machine ? | Appro 3Kg | Constrain |
@@ -25,4 +25,5 @@ XYZ bank need an automatic coin storing machine which also be used in cash count
 | 17. | What should be the warranty of the machine? | At least for 2 years | Constrain | 
 | 18. | What should be the color of the machine? | It should be white | Objective |
 | 19. | What should be the shape of the machine? | It should be rectangle | Objective |
-| 20. | In 1 min how many coins it should detect? | 
+| 20. | In 1 min how many coins it should detect? | | Function |
+| 21. | Do you need handle to carry the machine? | Yes | Function |
