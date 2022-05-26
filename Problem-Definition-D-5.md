@@ -6,15 +6,15 @@ XYZ bank need an automatic coin storing machine which also be used in cash count
     table 1:Questions and answers 
 | SI.NO | Questions | Answers | Objectives/functions/constrains |
 |-------|-----------|---------|---------------------------------|
-| 1. | Should be machine be automatic /manual | It should be automatic | Objective |
-| 2. | Machine should be portable /fixed | It should be portable | Objective |
+| 1. | Should be machine be automatic /manual? | It should be automatic | Objective |
+| 2. | Machine should be portable /fixed? | It should be portable | Objective |
 | 3. | What should be the size of the machine ? | 2 Cubic feet | constrain |
 | 4. | How much should be cost? | its should be upto 3500 | constrain |
 | 5. | Within how many days it should get ready ? | Within 3 months | constrain |
-| 6. | The machine should run on battery or electricity | On electricity | Function |
+| 6. | The machine should run on battery or electricity? | On electricity | Function |
 | 7. | What should be the maximum weight of the machine ? | Appro 3Kg | Constrain |
 | 8. | How many types of coins it should sort? | It should sort 1,2,5,10 rupees | Function |
-| 9. | Do you need any space to store the coins | Yes | Function |
+| 9. | Do you need any space to store the coins? | Yes | Function |
 | 10. | What type of material should be used to make the machine? | Good kind of materials | Objective |
 | 11. | Machine should be user friendly? | Yes | Objective |
 | 12. | Do you need any sound system in the machine? | If it fits into the budget then only or else no | Function |
