@@ -1,10 +1,10 @@
 # 1.problem definition 
 ## Need statement : 
-XYZ bank need an automatic coin storing machine which also be used in cash counters ,hotels and donation boxes.
+XYZ bank need an amachine for storing coins which also be used in cash counters ,hotels and donation boxes.
 
 ## 1.1 Question and answers 
     table 1:Questions and answers 
-| SI.NO | Questions | Answers | Objectives/functions/constrains |
+| Sl.NO | Questions | Answers | Objectives/functions/constrains |
 |-------|-----------|---------|---------------------------------|
 | 1. | Should be machine be automatic /manual? | It should be automatic | Objective |
 | 2. | Machine should be portable /fixed? | It should be portable | Objective |
@@ -27,3 +27,29 @@ XYZ bank need an automatic coin storing machine which also be used in cash count
 | 19. | What should be the shape of the machine? | It should be rectangle | Objective |
 | 20. | In 1 min how many coins it should detect? | | Function |
 | 21. | Do you need handle to carry the machine? | Yes | Function |
+## 1.2 Basic survey and requirements
+| Sl.NO | Observation from survey | Requirements |
+| 1. | Weight of machine | It should be easy to carry and transportable |
+| 2. | No of working hours | The machine should work fine for at least 5 to 6 hours |
+| 3. | Cost | Machine should built with minimum budget of 3500 |
+| 4. | The machine should run on battery or electricity? | On electricity |
+| 5. | How many types of coins it should sort? | It should sort 1,2,5,10 rupees |
+| 6. | Materials to be used | Materials used to built, must be non toxic and light weight |
+## 1.3 Identifying Client`s objectivs
+| Sl.NO | Objectives |
+| 1. | Machine should be automatic |
+| 2. | Machine should be portable |
+| 3. | Machine should be user friendly |
+| 4. | MAchine should be white in color |
+###
+
+
+
+
+
+
+
+
+
+
+
