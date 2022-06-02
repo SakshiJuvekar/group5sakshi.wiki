@@ -67,8 +67,3 @@ Design a automatic coin sorting machine, which is able to do accurate sorting of
 | 6. | Hold Coins |
 ### Problem definition version 1.3
 Design a automatic coin sorting machine, which is able to do accurate sorting of coins, it should be portable and user friendly. Machine must not exceed the volume of 2 cubic feets, budget to built should not exceed Rs. 3500 and it should work for 5 to 6 hours continuously. Machine should indicate the user after sorting process is completed and should not sort in case if coins are defective.
-
-
-
-
-
