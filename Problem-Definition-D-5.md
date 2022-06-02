@@ -29,6 +29,7 @@ XYZ bank need an amachine for storing coins which also be used in cash counters 
 | 21. | Do you need handle to carry the machine? | Yes | Function |
 ## 1.2 Basic survey and requirements
 | Sl.NO | Observation from survey | Requirements |
+|-------|-------------------------|--------------|
 | 1. | Weight of machine | It should be easy to carry and transportable |
 | 2. | No of working hours | The machine should work fine for at least 5 to 6 hours |
 | 3. | Cost | Machine should built with minimum budget of 3500 |
@@ -37,17 +38,35 @@ XYZ bank need an amachine for storing coins which also be used in cash counters 
 | 6. | Materials to be used | Materials used to built, must be non toxic and light weight |
 ## 1.3 Identifying Client`s objectivs
 | Sl.NO | Objectives |
+|-------|------------|
 | 1. | Machine should be automatic |
 | 2. | Machine should be portable |
 | 3. | Machine should be user friendly |
-| 4. | MAchine should be white in color |
-###
-
-
-
-
-
-
+| 4. | Machine should be white in color |
+| 5. | Machine should be hygienic |
+### Problem defination version 1.1
+Design a automatic coin sorting machine, which is able to do accurate sorting of coins, it should be portable and user friendly.
+## Identify constrains
+| Sl.No | Constraints |
+|-------|-------------|
+| 1. | Machine should be appro 3kg in weight |
+| 2. | Dimensions 2 Cubic feet |
+| 3. | Machine should be upto 3500 |
+| 4. | Machine should work  at least for 5 to 6 hours |
+| 5. | The warranty of the machine should be at least for 2 years |
+### Problem defination version 1.2
+Design a automatic coin sorting machine, which is able to do accurate sorting of coins, it should be portable and user friendly. Machine must not exceed the volume of 2 cubic feets, budget to built should not exceed Rs. 3500 and it should work for 5 to 6 hours continuously.
+## Establish functions
+| Sl.No | Functions |
+|-------|-----------|
+| 1. | Sort the coins |
+| 2. | Machine should sort 1,2,5 rupees |
+| 3. | Coins count should be displayed on screen separately with total count |
+| 4. | Indicate that process has been completed to the user |
+| 5. | Machine should detect the coins |
+| 6. | Hold Coins |
+### Problem definition version 1.3
+Design a automatic coin sorting machine, which is able to do accurate sorting of coins, it should be portable and user friendly. Machine must not exceed the volume of 2 cubic feets, budget to built should not exceed Rs. 3500 and it should work for 5 to 6 hours continuously. Machine should indicate the user after sorting process is completed and should not sort in case if coins are defective.
 
 
 
